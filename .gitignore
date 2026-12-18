@@ -1,0 +1,16 @@
+# Security & Credentials (Pop!_OS & R5)
+.env
+token.json
+credentials.json
+
+# Persistent state & database
+data/
+*.state.json
+state.json
+
+# Python & Environment
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.coverage

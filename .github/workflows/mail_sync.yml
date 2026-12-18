@@ -82,7 +82,7 @@ jobs:
           export GIT_SSH_COMMAND="ssh -i ~/.ssh/state_key -o IdentitiesOnly=yes"
           git -C data config user.name "github-actions[bot]"
           git -C data config user.email "github-actions[bot]@users.noreply.github.com"
-          git -C data add *.json
+          git -C data add '*.json'
           if git -C data diff --staged --quiet; then
             echo "Nessuna modifica allo stato da salvare."
           else
